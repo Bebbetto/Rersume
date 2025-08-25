@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+body {
+    font-family: 'Roboto',sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    background: #f8f6f6;
+    color: #283349;
+}
+
+.info{
+    display: flex;
+
+}
+
+.container{
+    margin: auto;
+    max-width: 1000px;
+}
+
+.card{
+    padding: 15px 20px;
+    background: #fff;
+    margin-bottom: 10px;
+    border: #cfcfcf solid 2px;
+    border-radius: 20px;
+
+}
+
+@media (max-width: 800px){
+    .info{
+        display: block;
+        text-align: center;
+    }
+}
+
+.info-text{
+    font-style: inherit;
+    font-weight: bold;
+    color: rgb(76, 87, 87);
+    margin-left: 40px;
+}
+
+.bg-purple{
+    background: rgba(240, 190, 240, 0.5);
+}
+
+.bg-yellow{
+    background: rgba(240, 237, 190, 0.5);
+}
+
+.bg-red{
+    background: rgba(231, 160, 160, 0.5);
+}
+
+.photo{
+    border-radius: 15px;
+    box-shadow: 4px 4px 14px rgba(0, 0, 0, 0.25);
+}
+
+p, h2, h1{
+    padding: 20px 0;
+}
+
+a{
+    text-decoration: none;
+    color: #283349;
+}
+
+a:hover{
+    text-decoration: underline;
+    color: #3c4350;
+}
+
+a:active{
+    color:blue
+}
+
+.btn{
+    background-color: #283349;
+    color: #fff;
+    border: none;
+    border-radius: 15px;
+    padding: 10px 15px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.btn:hover{
+    background-color: #555555;
+    transition: all .4s;
+}
+
+.list{
+    margin:0;
+    list-style: none;
+}
+
+.list li{
+padding-bottom: 5px;
+padding-top: 10px;
+font-size: 20px;
+padding-left: 15px;
+}
+
+.list li:nth-child(odd){
+    background-color: rgb(255, 242, 255);
+    border-radius: 20px;
+}
+
+.table{
+    width: 50%;
+    font-size: 20px;
+    border: none;
+}
+
+.table td{
+    padding-bottom: 15px;
+    width: 10%;
+}
+
+.table td:nth-child(2){
+    color: rgb(68, 68, 68);
+}
+
+.table td:nth-child(2):hover{
+    background-color: rgba(192, 189, 152, 0.5);
+}
+
+.form-row{
+    margin-bottom: 20px;
+}
+
+.form-row .form-group{
+    display: inline-block;
+    margin-right: 20px;
+    width: calc(50% - 20px);
+}
+
+@media (max-width: 650px){
+    .form-row{
+        display: block;
+    }
+
+    .form-row .form-group{
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+}
+
+.form-row .form-group:last-child{
+    margin-right: 0;
+}
+
+.form-group{
+    font-family: inherit;
+    font-size: 20px;
+    color: rgb(104, 104, 104) ;
+}
+
+.form h2{
+    text-align: center;
+}
+
+.form-group label{
+    display: block;
+    padding-left: 10px;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group textarea{
+    width: 100%;
+    box-sizing: border-box;
+    border: none;
+    padding: 10px 0 10px 10px;
+    border-radius: 20px;
+    outline: none;
+}
+
